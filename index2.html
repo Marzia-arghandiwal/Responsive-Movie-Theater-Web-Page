@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Starlight Cinemas</title>
+  <link rel="stylesheet" href="style2.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo">Starlight <span class="highlight">Cinemas</span></h1>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="#now-showing">Now Showing</a></li>
+          <li><a href="#about">About / Location</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-overlay">
+      <div class="hero-content">
+        <h2>Feel Every Moment on the Big Screen</h2>
+        <p>Immerse yourself in luxury — Dolby Atmos | Recliner Seats | Premium Snacks</p>
+        <a href="#now-showing" class="btn">See Showtimes</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="now-showing" class="movies-section">
+    <div class="container">
+      <h2 class="section-title">Now Showing</h2>
+      <div class="movie-cards">
+
+        <div class="movie-card">
+          <img src="https://tse2.mm.bing.net/th/id/OIP.mZEhAqTg9f08m6XRjPJF6wHaFj?cb=12&w=1024&h=768&rs=1&pid=ImgDetMain&o=7&rm=3" alt="image-1">
+          <div class="movie-info">
+            <h3>KAL HO NAA HO</h3>
+            
+            <a href="#" class="btn movie-btn">Book Tickets</a>
+          </div>
+        </div>
+
+        <div class="movie-card">
+          <img src="https://tse4.mm.bing.net/th/id/OIF.7K3yvH2rInUECU74wlX9Dw?cb=12&rs=1&pid=ImgDetMain&o=7&rm=3" alt="image-2">
+          <div class="movie-info">
+            <h3>KABHI KHOSHI KABHIE GHAM</h3>
+            <p>A heartfelt romance that weaves through city lights.</p>
+            <a href="#" class="btn movie-btn">Book Tickets</a>
+          </div>
+        </div>
+
+        <div class="movie-card">
+          <img src="https://th.bing.com/th/id/R.608c1556250d2cb2f666e8f205a46661?rik=At%2bwddzhd113eA&pid=ImgRaw&r=0" alt="image-3">
+          <div class="movie-info">
+            <h3>BAGHBAN</h3>
+            
+            <a href="#" class="btn movie-btn">Book Tickets</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about-section">
+    <div class="container">
+      <h2 class="section-title">About & Location</h2>
+      <p>Starlight Cinemas is located in the heart of the city, offering you the finest moviegoing experience. Drop by at 123 Cinema Avenue, or call us to reserve your seats in advance.</p>
+      <p><strong>Address:</strong> 123 Cinema Avenue, Downtown City</p>
+      <p><strong>Phone:</strong> +1 234 567 890 | <strong>Email:</strong> info@starlightcinemas.com</p>
+    </div>
+  </section>
+
+  <section id="contact" class="contact-section">
+    <div class="container">
+      <h2 class="section-title">Get in Touch</h2>
+      <form class="contact-form">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Message" rows="4" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Starlight Cinemas. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
